@@ -1,0 +1,5 @@
+*.vcd
+*.fst
+*.ghw
+*.out
+!waveforms/.gitkeep
